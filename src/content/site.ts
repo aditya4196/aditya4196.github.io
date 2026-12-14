@@ -27,7 +27,7 @@ export const TOP_COUNT = 3;
 export const features: Feature[] = [
   {
     id: "statement-pagination",
-    title: "Flink Statements UX optimization",
+    title: "Flink Statements Redesign",
     summary:
       "Redesigned the Flink statements list UI around a custom multi-region, time-ordered pagination algorithm in React.",
     points: [
